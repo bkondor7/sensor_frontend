@@ -27,6 +27,7 @@ private slots:
 private:
     QTcpSocket* m_socket;
     QLabel*     m_label;
+    QLabel*     m_dataLabel;
     QByteArray  m_buffer;
 };
 #endif // MAINWINDOW_H
